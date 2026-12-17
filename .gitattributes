@@ -1,0 +1,9 @@
+# Normalize line endings; build.sh must stay LF to run on Linux/macOS.
+* text=auto
+*.sh text eol=lf
+*.java text
+*.xml text
+*.md text
+*.png binary
+*.apk binary
+*.keystore binary
