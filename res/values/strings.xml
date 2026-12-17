@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LongSplit</string>
+    <string name="share_split">Split</string>
+    <string name="share_pages">Pages</string>
+    <string name="share_stitch">Stitch</string>
+    <string name="share_pdf">PDF</string>
+    <string name="share_edit">Edit</string>
+    <string name="sc_split">Long split</string>
+    <string name="sc_stitch">Stitch screenshots</string>
+    <string name="sc_stitch_short">Stitch</string>
+    <string name="sc_pdf">Images to PDF</string>
+    <string name="sc_edit">Edit image</string>
+    <string name="share_carousel">Carousel</string>
+    <string name="sc_carousel">Instagram carousel</string>
+    <string name="sc_carousel_short">Carousel</string>
+    <string name="share_pdftools">PDF tools</string>
+    <string name="sc_scan">Scan to PDF</string>
+    <string name="sc_scan_short">Scan</string>
+</resources>

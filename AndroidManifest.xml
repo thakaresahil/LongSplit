@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.longsplit" android:versionCode="13" android:versionName="2.1">
+    <uses-sdk android:minSdkVersion="29" android:targetSdkVersion="36"/>
+    <!-- Only to offer sharing straight to Instagram or WhatsApp when installed; not a permission. -->
+    <queries>
+        <package android:name="com.instagram.android"/>
+        <package android:name="com.whatsapp"/>
+        <package android:name="com.whatsapp.w4b"/>
+    </queries>
+    <application android:label="LongSplit" android:icon="@mipmap/icon"
+        android:largeHeap="true" android:allowBackup="false">
+        <activity android:name=".Main" android:exported="true"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden|density"
+            android:theme="@android:style/Theme.DeviceDefault.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <action android:name="android.intent.action.SEND_MULTIPLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/*"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <action android:name="android.intent.action.EDIT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/*"/>
+            </intent-filter>
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts"/>
+        </activity>
+        <!-- Separate share-sheet targets that go straight to one tool. -->
+        <activity-alias android:name=".ShareSplit" android:targetActivity=".Main" android:exported="true"
+            android:label="@string/share_split" android:icon="@mipmap/sc_split">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <action android:name="android.intent.action.SEND_MULTIPLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/*"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".SharePages" android:targetActivity=".Main" android:exported="true"
+            android:label="@string/share_pages" android:icon="@mipmap/icon">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <action android:name="android.intent.action.SEND_MULTIPLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/*"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".ShareStitch" android:targetActivity=".Main" android:exported="true"
+            android:label="@string/share_stitch" android:icon="@mipmap/sc_stitch">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND_MULTIPLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/*"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".SharePdf" android:targetActivity=".Main" android:exported="true"
+            android:label="@string/share_pdf" android:icon="@mipmap/sc_pdf">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <action android:name="android.intent.action.SEND_MULTIPLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/*"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".ShareEdit" android:targetActivity=".Main" android:exported="true"
+            android:label="@string/share_edit" android:icon="@mipmap/sc_edit">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/*"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".ShareCarousel" android:targetActivity=".Main" android:exported="true"
+            android:label="@string/share_carousel" android:icon="@mipmap/sc_carousel">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <action android:name="android.intent.action.SEND_MULTIPLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/*"/>
+            </intent-filter>
+        </activity-alias>
+        <!-- Shared PDFs open a list of the PDF tools. -->
+        <activity-alias android:name=".SharePdfTools" android:targetActivity=".Main" android:exported="true"
+            android:label="@string/share_pdftools" android:icon="@mipmap/sc_pdf">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <action android:name="android.intent.action.SEND_MULTIPLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="application/pdf"/>
+            </intent-filter>
+        </activity-alias>
+        <provider android:name=".Files" android:authorities="com.longsplit.files"
+            android:exported="false" android:grantUriPermissions="true"/>
+    </application>
+</manifest>

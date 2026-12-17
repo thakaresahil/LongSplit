@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="scan" android:enabled="true" android:icon="@mipmap/sc_scan"
+        android:shortcutShortLabel="@string/sc_scan_short" android:shortcutLongLabel="@string/sc_scan">
+        <intent android:action="com.longsplit.SHORTCUT" android:data="longsplit:scan"
+            android:targetPackage="com.longsplit" android:targetClass="com.longsplit.Main"/>
+    </shortcut>
+    <shortcut android:shortcutId="split" android:enabled="true" android:icon="@mipmap/sc_split"
+        android:shortcutShortLabel="@string/sc_split" android:shortcutLongLabel="@string/sc_split">
+        <intent android:action="com.longsplit.SHORTCUT" android:data="longsplit:split"
+            android:targetPackage="com.longsplit" android:targetClass="com.longsplit.Main"/>
+    </shortcut>
+    <shortcut android:shortcutId="stitch" android:enabled="true" android:icon="@mipmap/sc_stitch"
+        android:shortcutShortLabel="@string/sc_stitch_short" android:shortcutLongLabel="@string/sc_stitch">
+        <intent android:action="com.longsplit.SHORTCUT" android:data="longsplit:stitch"
+            android:targetPackage="com.longsplit" android:targetClass="com.longsplit.Main"/>
+    </shortcut>
+    <shortcut android:shortcutId="pdf" android:enabled="true" android:icon="@mipmap/sc_pdf"
+        android:shortcutShortLabel="@string/sc_pdf" android:shortcutLongLabel="@string/sc_pdf">
+        <intent android:action="com.longsplit.SHORTCUT" android:data="longsplit:pdf"
+            android:targetPackage="com.longsplit" android:targetClass="com.longsplit.Main"/>
+    </shortcut>
+    <shortcut android:shortcutId="edit" android:enabled="true" android:icon="@mipmap/sc_edit"
+        android:shortcutShortLabel="@string/sc_edit" android:shortcutLongLabel="@string/sc_edit">
+        <intent android:action="com.longsplit.SHORTCUT" android:data="longsplit:edit"
+            android:targetPackage="com.longsplit" android:targetClass="com.longsplit.Main"/>
+    </shortcut>
+    <shortcut android:shortcutId="carousel" android:enabled="true" android:icon="@mipmap/sc_carousel"
+        android:shortcutShortLabel="@string/sc_carousel_short" android:shortcutLongLabel="@string/sc_carousel">
+        <intent android:action="com.longsplit.SHORTCUT" android:data="longsplit:carousel"
+            android:targetPackage="com.longsplit" android:targetClass="com.longsplit.Main"/>
+    </shortcut>
+</shortcuts>
